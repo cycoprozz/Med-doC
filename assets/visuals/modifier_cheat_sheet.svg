@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Modifier Cheat Sheet</title>
+  <desc id="desc">Visual grouping of common CPT and HCPCS modifiers.</desc>
+  <rect width="1200" height="820" fill="#fbfbf8"/>
+  <text x="60" y="58" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#111827">Common Modifier Cheat Sheet</text>
+  <text x="60" y="92" font-family="Arial,sans-serif" font-size="16" fill="#475569">Modifiers must be supported by documentation and payer rules.</text>
+  <defs>
+    <style>
+      .card{stroke-width:2;rx:8}
+      .h{font-family:Arial,sans-serif;font-size:19px;font-weight:700;fill:#111827}
+      .b{font-family:Arial,sans-serif;font-size:14px;fill:#334155}
+      .m{font-family:Arial,sans-serif;font-size:15px;font-weight:700;fill:#0f172a}
+    </style>
+  </defs>
+  <rect class="card" x="70" y="135" width="330" height="180" fill="#e8f3ff" stroke="#60a5fa"/>
+  <text class="h" x="95" y="170">E/M And Surgery Timing</text>
+  <text class="m" x="95" y="205">25</text><text class="b" x="135" y="205">Separate E/M same day</text>
+  <text class="m" x="95" y="235">57</text><text class="b" x="135" y="235">Decision for surgery</text>
+  <text class="m" x="95" y="265">24</text><text class="b" x="135" y="265">Unrelated E/M in postop period</text>
+  <rect class="card" x="435" y="135" width="330" height="180" fill="#ecfdf5" stroke="#34d399"/>
+  <text class="h" x="460" y="170">Service Components</text>
+  <text class="m" x="460" y="205">26</text><text class="b" x="500" y="205">Professional component</text>
+  <text class="m" x="460" y="235">TC</text><text class="b" x="500" y="235">Technical component</text>
+  <text class="m" x="460" y="265">52</text><text class="b" x="500" y="265">Reduced service</text>
+  <rect class="card" x="800" y="135" width="330" height="180" fill="#fff7ed" stroke="#fb923c"/>
+  <text class="h" x="825" y="170">Multiple Or Distinct</text>
+  <text class="m" x="825" y="205">51</text><text class="b" x="865" y="205">Multiple procedures</text>
+  <text class="m" x="825" y="235">59</text><text class="b" x="865" y="235">Distinct procedural service</text>
+  <text class="m" x="825" y="265">XE/XS/XP/XU</text><text class="b" x="925" y="265">Specific distinct-service modifiers</text>
+  <rect class="card" x="70" y="360" width="330" height="180" fill="#f5f3ff" stroke="#a78bfa"/>
+  <text class="h" x="95" y="395">Side And Laterality</text>
+  <text class="m" x="95" y="430">LT</text><text class="b" x="135" y="430">Left side</text>
+  <text class="m" x="95" y="460">RT</text><text class="b" x="135" y="460">Right side</text>
+  <text class="m" x="95" y="490">50</text><text class="b" x="135" y="490">Bilateral procedure</text>
+  <rect class="card" x="435" y="360" width="330" height="180" fill="#fee2e2" stroke="#f87171"/>
+  <text class="h" x="460" y="395">Repeat Or Return</text>
+  <text class="m" x="460" y="430">76</text><text class="b" x="500" y="430">Repeat by same provider</text>
+  <text class="m" x="460" y="460">77</text><text class="b" x="500" y="460">Repeat by another provider</text>
+  <text class="m" x="460" y="490">78</text><text class="b" x="500" y="490">Related return during postop</text>
+  <text class="m" x="460" y="520">79</text><text class="b" x="500" y="520">Unrelated postop procedure</text>
+  <rect class="card" x="800" y="360" width="330" height="180" fill="#ccfbf1" stroke="#2dd4bf"/>
+  <text class="h" x="825" y="395">Split Surgical Care</text>
+  <text class="m" x="825" y="430">54</text><text class="b" x="865" y="430">Surgical care only</text>
+  <text class="m" x="825" y="460">55</text><text class="b" x="865" y="460">Postoperative management only</text>
+  <text class="m" x="825" y="490">56</text><text class="b" x="865" y="490">Preoperative management only</text>
+  <rect class="card" x="250" y="585" width="700" height="115" fill="#ffffff" stroke="#94a3b8"/>
+  <text class="h" x="280" y="622">Safety Rule</text>
+  <text class="b" x="280" y="654">Modifiers explain a real documented circumstance. They are not a tool to force payment.</text>
+  <text class="b" x="280" y="680">When in doubt: check CPT instructions, payer policy, NCCI edits, and the medical record.</text>
+</svg>

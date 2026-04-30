@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" role="img" aria-labelledby="title desc">
+  <title id="title">Medical Coding Exam Readiness Ladder</title>
+  <desc id="desc">A ladder showing stages from terminology to timed exam readiness.</desc>
+  <rect width="1000" height="720" fill="#f8fafc"/>
+  <text x="70" y="60" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#111827">Exam Readiness Ladder</text>
+  <text x="70" y="92" font-family="Arial,sans-serif" font-size="16" fill="#4b5563">Move up only when you can prove the skill with practice, not when a video is finished.</text>
+  <defs>
+    <style>
+      .step{stroke:#64748b;stroke-width:2;rx:8}
+      .num{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#0f172a}
+      .txt{font-family:Arial,sans-serif;font-size:15px;fill:#334155}
+      .goal{font-family:Arial,sans-serif;font-size:13px;fill:#475569}
+    </style>
+  </defs>
+  <rect class="step" x="100" y="590" width="800" height="62" fill="#e0f2fe"/>
+  <text class="num" x="125" y="625">1. Medical terminology and anatomy</text>
+  <text class="goal" x="125" y="645">You can understand the chart language.</text>
+  <rect class="step" x="100" y="510" width="800" height="62" fill="#dcfce7"/>
+  <text class="num" x="125" y="545">2. ICD-10-CM lookup and guidelines</text>
+  <text class="goal" x="125" y="565">You use Index, Tabular, notes, specificity, sequencing.</text>
+  <rect class="step" x="100" y="430" width="800" height="62" fill="#fef3c7"/>
+  <text class="num" x="125" y="465">3. CPT, HCPCS, modifiers, and units</text>
+  <text class="goal" x="125" y="485">You code services and supplies from documentation.</text>
+  <rect class="step" x="100" y="350" width="800" height="62" fill="#fee2e2"/>
+  <text class="num" x="125" y="385">4. Billing workflow and denials</text>
+  <text class="goal" x="125" y="405">You understand how codes become claims and payments.</text>
+  <rect class="step" x="100" y="270" width="800" height="62" fill="#ede9fe"/>
+  <text class="num" x="125" y="305">5. Mixed cases with rationales</text>
+  <text class="goal" x="125" y="325">You explain why each answer is supported.</text>
+  <rect class="step" x="100" y="190" width="800" height="62" fill="#fae8ff"/>
+  <text class="num" x="125" y="225">6. Timed practice at exam pace</text>
+  <text class="goal" x="125" y="245">You hit target accuracy under time pressure.</text>
+  <rect class="step" x="100" y="110" width="800" height="62" fill="#ccfbf1"/>
+  <text class="num" x="125" y="145">7. Schedule exam when repeat scores are ready</text>
+  <text class="goal" x="125" y="165">For CPC, aim for repeated 70%+ timed results before testing.</text>
+</svg>

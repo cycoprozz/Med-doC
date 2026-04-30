@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Professional vs Institutional Claims</title>
+  <desc id="desc">Comparison of CMS-1500/837P and UB-04/837I claims.</desc>
+  <rect width="1200" height="760" fill="#fbfbf8"/>
+  <text x="60" y="58" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#111827">Claim Form Map</text>
+  <text x="60" y="92" font-family="Arial,sans-serif" font-size="16" fill="#475569">Billing changes depending on whether the claim is professional or institutional.</text>
+  <defs>
+    <style>
+      .panel{stroke-width:2;rx:8}
+      .h{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#111827}
+      .sub{font-family:Arial,sans-serif;font-size:17px;font-weight:700;fill:#334155}
+      .b{font-family:Arial,sans-serif;font-size:15px;fill:#334155}
+      .small{font-family:Arial,sans-serif;font-size:13px;fill:#64748b}
+    </style>
+  </defs>
+  <rect class="panel" x="70" y="135" width="500" height="470" fill="#e8f3ff" stroke="#60a5fa"/>
+  <text class="h" x="105" y="180">Professional Claim</text>
+  <text class="sub" x="105" y="214">CMS-1500 paper / 837P electronic</text>
+  <text class="b" x="105" y="255">Common for:</text>
+  <text class="b" x="130" y="285">Physician office visits</text>
+  <text class="b" x="130" y="315">Professional services in hospitals</text>
+  <text class="b" x="130" y="345">Independent labs, imaging interpretation</text>
+  <text class="b" x="105" y="390">Common data:</text>
+  <text class="b" x="130" y="420">ICD-10-CM diagnosis codes</text>
+  <text class="b" x="130" y="450">CPT/HCPCS service lines</text>
+  <text class="b" x="130" y="480">Modifiers, units, POS, NPI, TIN</text>
+  <text class="small" x="105" y="545">Think: provider/professional service payment.</text>
+  <rect class="panel" x="630" y="135" width="500" height="470" fill="#ecfdf3" stroke="#34d399"/>
+  <text class="h" x="665" y="180">Institutional Claim</text>
+  <text class="sub" x="665" y="214">UB-04 paper / 837I electronic</text>
+  <text class="b" x="665" y="255">Common for:</text>
+  <text class="b" x="690" y="285">Hospitals</text>
+  <text class="b" x="690" y="315">Skilled nursing facilities</text>
+  <text class="b" x="690" y="345">Facility outpatient departments</text>
+  <text class="b" x="665" y="390">Common data:</text>
+  <text class="b" x="690" y="420">ICD-10-CM diagnoses</text>
+  <text class="b" x="690" y="450">ICD-10-PCS for inpatient procedures</text>
+  <text class="b" x="690" y="480">Revenue codes, bill type, DRG/APC context</text>
+  <text class="small" x="665" y="545">Think: facility resources and institutional payment.</text>
+  <rect x="200" y="645" width="800" height="58" rx="8" fill="#fff7ed" stroke="#fb923c" stroke-width="2"/>
+  <text x="230" y="680" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#7c2d12">One patient encounter can generate both claim types: facility bills resources; provider bills professional work.</text>
+</svg>

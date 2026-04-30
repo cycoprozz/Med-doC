@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680" role="img" aria-labelledby="title desc">
+  <title id="title">Medical Coding Code Sets Map</title>
+  <desc id="desc">A visual map showing ICD-10-CM, CPT, HCPCS Level II, and ICD-10-PCS purposes.</desc>
+  <rect width="1100" height="680" fill="#fbfbf8"/>
+  <text x="60" y="60" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#1f2937">Which Code Set Answers Which Question?</text>
+  <text x="60" y="94" font-family="Arial,sans-serif" font-size="16" fill="#4b5563">Strong coders do not mix code systems. They pick the system that matches the question.</text>
+  <defs>
+    <style>
+      .card{stroke-width:2;rx:8}
+      .h{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#111827}
+      .q{font-family:Arial,sans-serif;font-size:16px;font-weight:700;fill:#374151}
+      .b{font-family:Arial,sans-serif;font-size:14px;fill:#374151}
+      .tag{font-family:Arial,sans-serif;font-size:13px;font-weight:700;fill:#111827}
+    </style>
+  </defs>
+  <rect class="card" x="70" y="145" width="455" height="185" fill="#e8f3ff" stroke="#60a5fa"/>
+  <text class="h" x="100" y="185">ICD-10-CM</text>
+  <text class="q" x="100" y="220">Question: Why is the patient here?</text>
+  <text class="b" x="100" y="252">Diagnoses, symptoms, injuries, external causes,</text>
+  <text class="b" x="100" y="274">screening, history, status, social factors.</text>
+  <text class="tag" x="100" y="307">Maintained in U.S. by CDC/NCHS</text>
+  <rect class="card" x="575" y="145" width="455" height="185" fill="#ecfdf3" stroke="#34d399"/>
+  <text class="h" x="605" y="185">CPT</text>
+  <text class="q" x="605" y="220">Question: What professional service was done?</text>
+  <text class="b" x="605" y="252">E/M, surgery, anesthesia, radiology, pathology/lab,</text>
+  <text class="b" x="605" y="274">medicine services, Category II/III codes.</text>
+  <text class="tag" x="605" y="307">Maintained by AMA</text>
+  <rect class="card" x="70" y="380" width="455" height="185" fill="#fff7ed" stroke="#fb923c"/>
+  <text class="h" x="100" y="420">HCPCS Level II</text>
+  <text class="q" x="100" y="455">Question: What supply, drug, or special service?</text>
+  <text class="b" x="100" y="487">DME, drugs, ambulance, supplies, prosthetics,</text>
+  <text class="b" x="100" y="509">orthotics, and other payer-relevant items.</text>
+  <text class="tag" x="100" y="542">Maintained by CMS</text>
+  <rect class="card" x="575" y="380" width="455" height="185" fill="#f5f3ff" stroke="#a78bfa"/>
+  <text class="h" x="605" y="420">ICD-10-PCS</text>
+  <text class="q" x="605" y="455">Question: What inpatient hospital procedure?</text>
+  <text class="b" x="605" y="487">Facility inpatient procedure coding based on root</text>
+  <text class="b" x="605" y="509">operation, body system, approach, device, qualifier.</text>
+  <text class="tag" x="605" y="542">Maintained by CMS</text>
+  <text x="70" y="625" font-family="Arial,sans-serif" font-size="15" fill="#6b7280">Rule of thumb: ICD-10-CM explains medical necessity; CPT/HCPCS/PCS describe what was done.</text>
+</svg>

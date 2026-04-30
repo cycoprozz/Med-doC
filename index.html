@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Beginner-friendly medical coding and billing learning app.">
+  <title>Med doC Beginner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="#start">
+        <span class="brand-icon">M</span>
+        <span><strong>Med doC Beginner</strong><small>Learn one small step at a time</small></span>
+      </a>
+      <div class="links">
+        <a href="#start">Start</a>
+        <a href="#simple-path">Path</a>
+        <a href="#explainers">Explain</a>
+        <a href="#practice">Practice</a>
+        <a href="#dictionary">Dictionary</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="start" class="wrap hero">
+      <div>
+        <p class="kicker">New to medical coding and billing?</p>
+        <h1>You do not have to understand everything today.</h1>
+        <p class="big">This beginner version breaks the field into small pieces: what coders do, what billers do, what the code sets mean, and how claims get paid or denied.</p>
+        <div class="actions">
+          <a class="button main" href="#simple-path">Show me the simple path</a>
+          <a class="button" href="#practice">Try tiny practice</a>
+        </div>
+      </div>
+      <aside class="comfort-card">
+        <h2>First truth</h2>
+        <p>Medical coding is not about memorizing thousands of codes. It is about learning where to look, what rules to follow, and how to prove your answer from the chart.</p>
+        <div class="spotlight" id="termSpotlight"></div>
+        <div class="mini-list">
+          <span>Read</span>
+          <span>Find</span>
+          <span>Verify</span>
+          <span>Explain</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="wrap note">
+      <strong>Plain-English reality:</strong> most people do not take a “state board” for this field. They usually prepare for national certifications like CPC, CPB, CCA, CCS, or CCS-P. You can decide later. First, learn the basics.
+    </section>
+
+    <section id="simple-path" class="wrap block">
+      <div class="title">
+        <p class="kicker">The simple path</p>
+        <h2>Five ideas before anything else</h2>
+      </div>
+      <div class="path" id="pathCards"></div>
+    </section>
+
+    <section id="explainers" class="wrap block">
+      <div class="title">
+        <p class="kicker">Explain it slowly</p>
+        <h2>Tap a topic to see what it means</h2>
+      </div>
+      <div class="explainer-layout">
+        <div class="topic-list" id="topicList"></div>
+        <article class="explainer-card" id="explainerCard"></article>
+      </div>
+    </section>
+
+    <section class="wrap block">
+      <div class="title">
+        <p class="kicker">Picture it</p>
+        <h2>Visuals with plain explanations</h2>
+      </div>
+      <div class="visual-reader">
+        <div class="visual-copy" id="visualCopy"></div>
+        <div class="visual-frame"><img id="visualImg" src="assets/visuals/code_sets_map.svg" alt="Medical code sets visual"></div>
+      </div>
+      <div class="visual-buttons" id="visualButtons"></div>
+    </section>
+
+    <section id="practice" class="wrap block">
+      <div class="title">
+        <p class="kicker">Tiny practice</p>
+        <h2>No pressure. Just learn the pattern.</h2>
+      </div>
+      <div class="practice-grid">
+        <article class="practice-card">
+          <h3>Which bucket?</h3>
+          <p>Pick whether the item belongs to diagnosis coding, procedure coding, or billing.</p>
+          <div id="bucketPractice"></div>
+        </article>
+        <article class="practice-card">
+          <h3>What happens next?</h3>
+          <p>Practice the next step in a claim or denial situation.</p>
+          <div id="nextStepPractice"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap block">
+      <div class="title">
+        <p class="kicker">Memory builder</p>
+        <h2>Learn the acronyms by seeing them again and again</h2>
+      </div>
+      <div class="memory-layout">
+        <article class="memory-card">
+          <div class="memory-head">
+            <h3>Acronym flashcard</h3>
+            <span id="flashCount">1 / 1</span>
+          </div>
+          <button class="flashcard" id="flashcard" type="button" aria-live="polite"></button>
+          <div class="memory-actions">
+            <button class="button" id="showMeaning" type="button">Show meaning</button>
+            <button class="button main" id="nextFlashcard" type="button">Next acronym</button>
+          </div>
+        </article>
+        <article class="memory-card">
+          <h3>Term review</h3>
+          <p>These are the words that show up constantly in coding and billing. Read one row every time you open the app.</p>
+          <div id="reviewStack" class="review-stack"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="dictionary" class="wrap block">
+      <div class="title">
+        <p class="kicker">Dictionary</p>
+        <h2>Words you will hear a lot</h2>
+      </div>
+      <label class="search">
+        <span>Search a word or acronym</span>
+        <input id="termSearch" type="search" placeholder="Try claim, CPT, EOB, modifier, denial...">
+      </label>
+      <div class="dictionary-help">Every acronym card includes the full meaning first, then the plain-English use. This is intentional repetition for memory.</div>
+      <div class="terms" id="terms"></div>
+    </section>
+
+    <section class="wrap block">
+      <div class="title">
+        <p class="kicker">When you are ready</p>
+        <h2>Move to the deeper app</h2>
+      </div>
+      <div class="ready-card">
+        <p>After this beginner version feels comfortable, open the more detailed app in the separate folder named <strong>Med doC</strong>. That version has more exam-style practice, progress tracking, and advanced visuals.</p>
+        <a class="button main" href="../Med%20doC/index.html">Open Med doC</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>Med doC Beginner</span>
+    <span>Built for slow, clear first steps.</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

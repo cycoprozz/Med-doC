@@ -1,0 +1,11 @@
+{
+  "name": "med-doc-beginner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beginner-friendly medical coding and billing learning app.",
+  "scripts": {
+    "start": "python3 -m http.server 5174",
+    "check": "node --check app.js"
+  }
+}
+
