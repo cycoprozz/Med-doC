@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">Denial Decision Tree</title>
+  <desc id="desc">Decision tree for handling claim denials.</desc>
+  <rect width="1200" height="780" fill="#f8fafc"/>
+  <text x="60" y="58" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#111827">Denial Decision Tree</text>
+  <text x="60" y="92" font-family="Arial,sans-serif" font-size="16" fill="#475569">Do not blindly resubmit. Find the root cause first.</text>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2,2 L10,6 L2,10 Z" fill="#334155"/></marker>
+    <style>
+      .box{fill:#fff;stroke:#94a3b8;stroke-width:2;rx:8}
+      .deny{fill:#fee2e2;stroke:#ef4444;stroke-width:2;rx:8}
+      .act{fill:#ecfdf5;stroke:#22c55e;stroke-width:2;rx:8}
+      .h{font-family:Arial,sans-serif;font-size:17px;font-weight:700;fill:#111827}
+      .b{font-family:Arial,sans-serif;font-size:13px;fill:#334155}
+      .a{stroke:#334155;stroke-width:2.2;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="deny" x="455" y="130" width="290" height="82"/>
+  <text class="h" x="500" y="163">Claim Denied</text>
+  <text class="b" x="500" y="188">Read EOB/ERA, CARC/RARC, payer policy</text>
+  <path class="a" d="M600 212 V260"/>
+  <rect class="box" x="455" y="275" width="290" height="86"/>
+  <text class="h" x="505" y="307">What Type?</text>
+  <text class="b" x="492" y="333">Eligibility, auth, coding, medical necessity, duplicate, timely filing</text>
+  <path class="a" d="M455 318 H310"/>
+  <path class="a" d="M600 361 V420"/>
+  <path class="a" d="M745 318 H890"/>
+  <rect class="box" x="80" y="280" width="230" height="100"/>
+  <text class="h" x="105" y="313">Data Problem?</text>
+  <text class="b" x="105" y="339">DOB, ID, payer, NPI, POS</text>
+  <text class="b" x="105" y="359">Fix claim data if wrong</text>
+  <rect class="box" x="485" y="435" width="230" height="100"/>
+  <text class="h" x="510" y="468">Coverage Problem?</text>
+  <text class="b" x="510" y="494">Policy, LCD/NCD, auth</text>
+  <text class="b" x="510" y="514">Check documentation support</text>
+  <rect class="box" x="890" y="280" width="230" height="100"/>
+  <text class="h" x="915" y="313">Coding Problem?</text>
+  <text class="b" x="915" y="339">Modifier, bundle, units</text>
+  <text class="b" x="915" y="359">Verify against documentation</text>
+  <path class="a" d="M195 380 V455"/>
+  <path class="a" d="M600 535 V590"/>
+  <path class="a" d="M1005 380 V455"/>
+  <rect class="act" x="80" y="470" width="230" height="105"/>
+  <text class="h" x="105" y="503">Corrected Claim</text>
+  <text class="b" x="105" y="529">Use when original claim data</text>
+  <text class="b" x="105" y="549">was wrong and documentation supports fix</text>
+  <rect class="act" x="485" y="605" width="230" height="105"/>
+  <text class="h" x="510" y="638">Appeal</text>
+  <text class="b" x="510" y="664">Use when payer decision appears</text>
+  <text class="b" x="510" y="684">wrong and documentation supports service</text>
+  <rect class="act" x="890" y="470" width="230" height="105"/>
+  <text class="h" x="915" y="503">No Rebill Yet</text>
+  <text class="b" x="915" y="529">If documentation is missing,</text>
+  <text class="b" x="915" y="549">query or request records first</text>
+  <text x="70" y="750" font-family="Arial,sans-serif" font-size="14" fill="#64748b">Good denial work prevents repeats: track root cause, department, payer, fix, and prevention step.</text>
+</svg>

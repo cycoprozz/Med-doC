@@ -1,0 +1,11 @@
+{
+  "name": "med-doc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive medical coding and billing study app for Netlify.",
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "check": "node --check app.js"
+  }
+}
+

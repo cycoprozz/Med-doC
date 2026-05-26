@@ -1,0 +1,21 @@
+
+# Joffre migration safety ignores
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.next/
+dist/
+build/
+coverage/
+.cache/
+.netlify/
+.vercel/
+*.log
+*.pem
+*.key

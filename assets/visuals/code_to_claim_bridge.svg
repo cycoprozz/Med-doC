@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Documentation To Claim Bridge</title>
+  <desc id="desc">Visual showing how chart documentation turns into codes and then a claim.</desc>
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <text x="60" y="58" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#111827">From Documentation To Claim</text>
+  <text x="60" y="92" font-family="Arial,sans-serif" font-size="16" fill="#475569">This is the bridge between coding accuracy and billing success.</text>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2,2 L10,6 L2,10 Z" fill="#334155"/></marker>
+    <style>
+      .box{fill:#fff;stroke:#94a3b8;stroke-width:2;rx:8}
+      .blue{fill:#e8f3ff;stroke:#60a5fa;stroke-width:2;rx:8}
+      .green{fill:#ecfdf5;stroke:#34d399;stroke-width:2;rx:8}
+      .orange{fill:#fff7ed;stroke:#fb923c;stroke-width:2;rx:8}
+      .h{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#111827}
+      .b{font-family:Arial,sans-serif;font-size:14px;fill:#334155}
+      .a{stroke:#334155;stroke-width:2.4;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="blue" x="70" y="145" width="250" height="135"/>
+  <text class="h" x="95" y="180">Medical Record</text>
+  <text class="b" x="95" y="210">History, exam, assessment</text>
+  <text class="b" x="95" y="232">Procedure note, orders</text>
+  <text class="b" x="95" y="254">Time/MDM when needed</text>
+  <path class="a" d="M320 212 H390"/>
+  <rect class="box" x="405" y="145" width="250" height="135"/>
+  <text class="h" x="430" y="180">Coder Abstracts</text>
+  <text class="b" x="430" y="210">Diagnoses</text>
+  <text class="b" x="430" y="232">Procedures/services</text>
+  <text class="b" x="430" y="254">Supplies, drugs, units</text>
+  <path class="a" d="M655 212 H725"/>
+  <rect class="green" x="740" y="145" width="300" height="135"/>
+  <text class="h" x="765" y="180">Codes Selected</text>
+  <text class="b" x="765" y="210">ICD-10-CM supports why</text>
+  <text class="b" x="765" y="232">CPT/HCPCS supports what</text>
+  <text class="b" x="765" y="254">Modifiers explain circumstances</text>
+  <path class="a" d="M890 280 V340"/>
+  <rect class="orange" x="740" y="355" width="300" height="135"/>
+  <text class="h" x="765" y="390">Claim Built</text>
+  <text class="b" x="765" y="420">Patient, payer, NPI, POS</text>
+  <text class="b" x="765" y="442">Dates, charges, units</text>
+  <text class="b" x="765" y="464">Diagnosis pointers</text>
+  <path class="a" d="M740 422 H670"/>
+  <rect class="box" x="405" y="355" width="250" height="135"/>
+  <text class="h" x="430" y="390">Claim Scrub</text>
+  <text class="b" x="430" y="420">Format edits</text>
+  <text class="b" x="430" y="442">NCCI/MUE checks</text>
+  <text class="b" x="430" y="464">Medical necessity review</text>
+  <path class="a" d="M405 422 H335"/>
+  <rect class="box" x="70" y="355" width="250" height="135"/>
+  <text class="h" x="95" y="390">Payer Processes</text>
+  <text class="b" x="95" y="420">Pay</text>
+  <text class="b" x="95" y="442">Deny</text>
+  <text class="b" x="95" y="464">Request records</text>
+  <rect class="box" x="155" y="575" width="890" height="85"/>
+  <text class="h" x="185" y="610">Weak Link Principle</text>
+  <text class="b" x="185" y="638">A perfect code cannot fix bad documentation. A perfect chart can still be denied if billing data, policy, authorization, or payer rules are wrong.</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">ICD-10-CM Lookup Path</title>
+  <desc id="desc">Step-by-step visual path for looking up diagnosis codes.</desc>
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <text x="60" y="58" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#111827">ICD-10-CM Lookup Path</text>
+  <text x="60" y="92" font-family="Arial,sans-serif" font-size="16" fill="#475569">Never stop at the Index. The Tabular List and guidelines decide the final code.</text>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2,2 L10,6 L2,10 Z" fill="#334155"/></marker>
+    <style>
+      .box{fill:#fff;stroke:#94a3b8;stroke-width:2;rx:8}
+      .warn{fill:#fff7ed;stroke:#fb923c;stroke-width:2;rx:8}
+      .ok{fill:#ecfdf5;stroke:#34d399;stroke-width:2;rx:8}
+      .h{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#0f172a}
+      .b{font-family:Arial,sans-serif;font-size:14px;fill:#334155}
+      .a{stroke:#334155;stroke-width:2.4;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="box" x="70" y="140" width="250" height="105"/>
+  <text class="h" x="95" y="173">1. Read Documentation</text>
+  <text class="b" x="95" y="200">Reason for encounter</text>
+  <text class="b" x="95" y="220">Confirmed conditions</text>
+  <path class="a" d="M320 193 H390"/>
+  <rect class="box" x="405" y="140" width="250" height="105"/>
+  <text class="h" x="430" y="173">2. Choose Main Term</text>
+  <text class="b" x="430" y="200">Disease, symptom, injury</text>
+  <text class="b" x="430" y="220">Avoid vague shortcuts</text>
+  <path class="a" d="M655 193 H725"/>
+  <rect class="warn" x="740" y="140" width="310" height="105"/>
+  <text class="h" x="765" y="173">3. Search Alphabetic Index</text>
+  <text class="b" x="765" y="200">Check subterms and cross-references</text>
+  <text class="b" x="765" y="220">Note tentative code only</text>
+  <path class="a" d="M895 245 V305"/>
+  <rect class="warn" x="740" y="320" width="310" height="125"/>
+  <text class="h" x="765" y="353">4. Verify In Tabular List</text>
+  <text class="b" x="765" y="380">Includes / Excludes notes</text>
+  <text class="b" x="765" y="400">Laterality and specificity</text>
+  <text class="b" x="765" y="420">Seventh character if required</text>
+  <path class="a" d="M740 383 H670"/>
+  <rect class="box" x="405" y="320" width="250" height="125"/>
+  <text class="h" x="430" y="353">5. Apply Guidelines</text>
+  <text class="b" x="430" y="380">Code first / additional code</text>
+  <text class="b" x="430" y="400">Combination codes</text>
+  <text class="b" x="430" y="420">Chapter-specific rules</text>
+  <path class="a" d="M405 383 H335"/>
+  <rect class="box" x="70" y="320" width="250" height="125"/>
+  <text class="h" x="95" y="353">6. Sequence Codes</text>
+  <text class="b" x="95" y="380">Encounter reason first</text>
+  <text class="b" x="95" y="400">Follow official rules</text>
+  <text class="b" x="95" y="420">Add needed detail codes</text>
+  <path class="a" d="M195 445 V505"/>
+  <rect class="ok" x="70" y="520" width="980" height="110"/>
+  <text class="h" x="95" y="553">7. Final Check Before Claim Or Exam Answer</text>
+  <text class="b" x="95" y="582">Does documentation support every code? Is the code current for the date of service? Did you verify payer or exam-specific rules?</text>
+  <text class="b" x="95" y="606">If the answer depends on a missing detail, query the provider or choose the best exam answer based only on documented facts.</text>
+  <text x="70" y="695" font-family="Arial,sans-serif" font-size="14" fill="#64748b">Memory rule: Documentation → Index → Tabular → Guidelines → Sequencing → Claim/exam answer.</text>
+</svg>

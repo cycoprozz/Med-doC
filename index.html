@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive medical coding and billing study app with practice games, visuals, glossary, and exam prep.">
+  <title>Med doC | Medical Coding and Billing Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-shell">
+    <nav class="topbar" aria-label="Main navigation">
+      <a class="brand" href="#dashboard" aria-label="Med doC dashboard">
+        <span class="brand-mark">Md</span>
+        <span>
+          <strong>Med doC</strong>
+          <small>Coding + Billing Lab</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#roadmap">Roadmap</a>
+        <a href="#visual-lab">Visual Lab</a>
+        <a href="#games">Games</a>
+        <a href="#glossary">Glossary</a>
+        <a href="#resources">Resources</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="dashboard" class="hero app-shell">
+      <div class="hero-copy">
+        <p class="eyebrow">Realistic certification prep, not memorization theater</p>
+        <h1>Learn medical coding and billing by seeing the workflow, then practicing it.</h1>
+        <p class="lede">Use visual maps, timed drills, denial labs, modifier games, and glossary flashcards to build the habits used in real coding and revenue cycle work.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#games">Start Practice</a>
+          <a class="btn ghost" href="#visual-lab">Open Visual Lab</a>
+        </div>
+      </div>
+      <div class="dashboard-card" aria-label="Study progress dashboard">
+        <div class="card-head">
+          <span>Progress</span>
+          <button class="text-btn" type="button" id="resetProgress">Reset</button>
+        </div>
+        <div class="meter">
+          <svg viewBox="0 0 140 140" aria-hidden="true">
+            <circle cx="70" cy="70" r="58"></circle>
+            <circle id="progressRing" cx="70" cy="70" r="58"></circle>
+          </svg>
+          <div>
+            <strong id="progressPct">0%</strong>
+            <span>practice mastery</span>
+          </div>
+        </div>
+        <dl class="stat-grid">
+          <div><dt>Correct</dt><dd id="statCorrect">0</dd></div>
+          <div><dt>Attempts</dt><dd id="statAttempts">0</dd></div>
+          <div><dt>Streak</dt><dd id="statStreak">0</dd></div>
+          <div><dt>Games</dt><dd id="statGames">0</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="app-shell warning-strip" aria-label="Important study reality">
+      <strong>Important:</strong> medical coding/billing is usually credentialed through AAPC/AHIMA-style national certifications, not a generic state board. Always verify your exam's current allowed books, dates, and rules.
+    </section>
+
+    <section id="roadmap" class="app-shell section-block">
+      <div class="section-title">
+        <p class="eyebrow">Path</p>
+        <h2>Roadmap From Beginner To Exam Ready</h2>
+      </div>
+      <div class="roadmap" id="roadmapSteps"></div>
+    </section>
+
+    <section id="visual-lab" class="app-shell section-block">
+      <div class="section-title">
+        <p class="eyebrow">Visual Lab</p>
+        <h2>See How Coding And Billing Fit Together</h2>
+      </div>
+      <div class="visual-tabs" role="tablist" aria-label="Visual diagrams">
+        <button class="tab active" type="button" data-visual="flow">Claim Flow</button>
+        <button class="tab" type="button" data-visual="lookup">ICD Lookup</button>
+        <button class="tab" type="button" data-visual="claim">Claim Anatomy</button>
+        <button class="tab" type="button" data-visual="denial">Denials</button>
+        <button class="tab" type="button" data-visual="codesets">Code Sets</button>
+      </div>
+      <div class="visual-stage" id="visualStage" aria-live="polite"></div>
+      <div class="visual-gallery">
+        <a href="assets/visuals/revenue_cycle_flow.svg">Revenue cycle SVG</a>
+        <a href="assets/visuals/icd10cm_lookup_path.svg">ICD-10-CM lookup SVG</a>
+        <a href="assets/visuals/modifier_cheat_sheet.svg">Modifier cheat sheet SVG</a>
+        <a href="assets/visuals/denial_decision_tree.svg">Denial decision SVG</a>
+      </div>
+    </section>
+
+    <section id="games" class="app-shell section-block">
+      <div class="section-title">
+        <p class="eyebrow">Practice Games</p>
+        <h2>Train The Decisions You Will Actually Make</h2>
+      </div>
+      <div class="game-grid">
+        <article class="game-panel">
+          <div class="panel-head">
+            <h3>Code Set Sorter</h3>
+            <span class="pill">Beginner</span>
+          </div>
+          <p>Choose the right coding system for each real-world item.</p>
+          <div id="sorterGame" class="game-body"></div>
+        </article>
+        <article class="game-panel">
+          <div class="panel-head">
+            <h3>Denial Fix Lab</h3>
+            <span class="pill orange">Billing</span>
+          </div>
+          <p>Pick the realistic next action. Do not just rebill everything.</p>
+          <div id="denialGame" class="game-body"></div>
+        </article>
+        <article class="game-panel">
+          <div class="panel-head">
+            <h3>Modifier Match</h3>
+            <span class="pill green">CPT</span>
+          </div>
+          <p>Match common modifiers to documented circumstances.</p>
+          <div id="modifierGame" class="game-body"></div>
+        </article>
+        <article class="game-panel wide">
+          <div class="panel-head">
+            <h3>Timed Exam Sprint</h3>
+            <span class="pill red">Exam Pace</span>
+          </div>
+          <p>Short mixed questions with timer pressure and rationales.</p>
+          <div id="quizGame" class="game-body"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="app-shell section-block">
+      <div class="section-title">
+        <p class="eyebrow">Scenario Lab</p>
+        <h2>Read Documentation Like A Coder</h2>
+      </div>
+      <div class="scenario-layout">
+        <div id="scenarioCard" class="scenario-card"></div>
+        <div id="scenarioChecklist" class="checklist-card"></div>
+      </div>
+    </section>
+
+    <section id="glossary" class="app-shell section-block">
+      <div class="section-title">
+        <p class="eyebrow">Terms</p>
+        <h2>Common Terms, Acronyms, And Definitions</h2>
+      </div>
+      <div class="toolbar">
+        <label class="search-box">
+          <span>Search glossary</span>
+          <input id="glossarySearch" type="search" placeholder="Try NCCI, EOB, modifier, clean claim...">
+        </label>
+        <select id="glossaryCategory" aria-label="Glossary category">
+          <option value="all">All categories</option>
+          <option value="coding">Coding</option>
+          <option value="billing">Billing</option>
+          <option value="acronym">Acronyms</option>
+          <option value="modifier">Modifiers</option>
+          <option value="denial">Denials</option>
+        </select>
+      </div>
+      <div id="glossaryList" class="glossary-list"></div>
+    </section>
+
+    <section id="resources" class="app-shell section-block">
+      <div class="section-title">
+        <p class="eyebrow">References</p>
+        <h2>Study Resources Included In This App</h2>
+      </div>
+      <div class="resource-grid">
+        <a class="resource-card" href="assets/CDC_FY2026_ICD10CM_Official_Guidelines.pdf"><strong>FY 2026 ICD-10-CM Guidelines</strong><span>Use this current CDC guideline PDF for 2026 practice.</span></a>
+        <a class="resource-card" href="assets/CDC_FY2024_ICD10CM_Official_Guidelines.pdf"><strong>FY 2024 ICD-10-CM Guidelines</strong><span>Original PDF you supplied. Good for structure; not final for 2026.</span></a>
+        <a class="resource-card" href="assets/CDC_Archived_ICD10CM_Tabular_List_2021.pdf"><strong>2021 ICD-10-CM Tabular List</strong><span>Historical/structure reference. Do not use as current code authority.</span></a>
+        <a class="resource-card" href="https://youtu.be/B8-axuAKZNc" target="_blank" rel="noreferrer"><strong>AMCI YouTube Course</strong><span>Free video course resource you shared.</span></a>
+      </div>
+      <div class="source-note">
+        Built around CDC/CMS/AMA/AAPC/AHIMA facts checked for 2026. The app avoids copyrighted CPT descriptions and proprietary exam questions.
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-shell footer">
+    <span>Med doC</span>
+    <span>Static Netlify-ready study app. Progress stays in your browser.</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
